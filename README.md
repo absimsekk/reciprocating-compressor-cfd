@@ -61,9 +61,9 @@ resolves the fields it averages and shows where that lumping holds.
 
 ## Related work
 
-The valve and wall heat-transfer inputs are characterised in [High-pressure check valves](https://github.com/astralisxx/check-valve-cfd)
-and [Compressor heat transfer](https://github.com/astralisxx/compressor-heat-transfer); the 0-D model runs inside the
-[LOGOS-YB690 Booster](https://github.com/astralisxx/logos-yb690-booster) simulator. Earlier 2-D CFD model:
+The valve and wall heat-transfer inputs are characterised in [High-pressure check valves](https://github.com/absimsekk/check-valve-cfd)
+and [Compressor heat transfer](https://github.com/absimsekk/compressor-heat-transfer); the 0-D model runs inside the
+[LOGOS-YB690 Booster](https://github.com/absimsekk/logos-yb690-booster) simulator. Earlier 2-D CFD model:
 [ICCHMT 2025 paper](https://doi.org/10.1007/978-3-032-16138-3_36).
 
 <details>
